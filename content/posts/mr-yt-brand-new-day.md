@@ -7,7 +7,7 @@ description = "Mr YT - Brand New Day: An album recommendation by Mark on why to 
 author = 'Mark'
 +++
 
-![](/images/covers/mr-yt-brand-new-day.jpg)  
+![](/images/covers/mr-yt-brand-new-day.webp)  
 ---  
   
 Today’s listening is Mr YT (Yuji Takenouchi)’s Brand New Day.

@@ -7,7 +7,7 @@ description = "Shinetiac - Not All Who Wander Are Lost: An album recommendation 
 author = 'Mark'
 +++
 
-![](/images/covers/shinetiac-not-all-who-wander-are-lost.jpg)  
+![](/images/covers/shinetiac-not-all-who-wander-are-lost.webp)  
 ---  
   
   

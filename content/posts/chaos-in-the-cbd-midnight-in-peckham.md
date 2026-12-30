@@ -7,7 +7,7 @@ description = "Chaos in the CBD - Midnight in Peckham: An album recommendation b
 author = 'Stef'
 +++
 
-[![](/images/covers/chaos-in-the-cbd-midnight-in-peckham.jpg)](https://open.spotify.com/album/1FkRaulfd1pFzkwzB61vgE?si=11_qRtGuQ66Wi6A1j2o5IQ)
+[![](/images/covers/chaos-in-the-cbd-midnight-in-peckham.webp)](https://open.spotify.com/album/1FkRaulfd1pFzkwzB61vgE?si=11_qRtGuQ66Wi6A1j2o5IQ)
 
 No, CBD does not refer to the stuff you get at the smart shop. It means Central Business District, a term commonly used in New Zeeland (and Australia) when talking about a city center. The two brothers in Chaos in the CBD hail from Auckland, and moved to London shortly after the duo was formed. As for the title, Peckham is a neighbourhood in London.   
   

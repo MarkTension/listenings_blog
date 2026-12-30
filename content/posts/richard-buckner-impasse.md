@@ -7,7 +7,7 @@ description = "Richard Buckner - Impasse: An album recommendation by Camiel on w
 author = 'Camiel'
 +++
 
-[![](/images/covers/richard-buckner-impasse.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsZvkfI-JgabfDfiz32nNilt_wfBcVh3QJ9kpR9JG8W_ZzLcnPkBiWEhRm5JKeWASVeaFB7Q230B73xqh_YRbibzBnijJUXHeUqlFX940zbc4tJLF-6-gF4JCVz28l5wkieirWx-dlL-F2rfllmScJyrnVl5DWEHcJWje5j82EpxUr01UyJPvWuO47L2qp/s1600/a2051245492_10.jpg)
+[![](/images/covers/richard-buckner-impasse.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsZvkfI-JgabfDfiz32nNilt_wfBcVh3QJ9kpR9JG8W_ZzLcnPkBiWEhRm5JKeWASVeaFB7Q230B73xqh_YRbibzBnijJUXHeUqlFX940zbc4tJLF-6-gF4JCVz28l5wkieirWx-dlL-F2rfllmScJyrnVl5DWEHcJWje5j82EpxUr01UyJPvWuO47L2qp/s1600/a2051245492_10.jpg)
 
   
   

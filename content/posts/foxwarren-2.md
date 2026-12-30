@@ -7,7 +7,7 @@ description = "Foxwarren - 2: An album recommendation by Camiel on why to listen
 author = 'Camiel'
 +++
 
-[![](/images/covers/foxwarren-2.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgW5yYdQSvvYVwrah6t7kf85Zs_8UB5Qtup3-kanIVn2JmjzQZZhIFuKtdBuItxL6VUgEVGNbT1OgUG7ltKyCQrovcTjqi_8FlMNztZEdqWEg-RoU4IPtXz0viPcpytJDzuznRJmCBMVUL07-_TTEtHMijaBVPh_Elx_OAfXayFRZpZi6yYGfA9gwdc3L55/s225/foxwarren2.jpeg)
+[![](/images/covers/foxwarren-2.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgW5yYdQSvvYVwrah6t7kf85Zs_8UB5Qtup3-kanIVn2JmjzQZZhIFuKtdBuItxL6VUgEVGNbT1OgUG7ltKyCQrovcTjqi_8FlMNztZEdqWEg-RoU4IPtXz0viPcpytJDzuznRJmCBMVUL07-_TTEtHMijaBVPh_Elx_OAfXayFRZpZi6yYGfA9gwdc3L55/s225/foxwarren2.jpeg)
 
   
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.11"
+# dependencies = ["pillow==11.3.0"]
 # ///
 """
 Download every externally hosted image in content/ into static/images/covers/
@@ -14,7 +15,8 @@ Safe to re-run: images that are already local are skipped. New posts with an
 external image URL get picked up the next time you run it.
 
 Blogger thumbnails are fetched at a larger size (s1200) so social previews look
-sharp. A broken `blob:` image linked to a Spotify album is replaced with the
+sharp. Every cover is then saved as WebP, at most 1000px wide, so pages stay
+light. Local JPG/PNG covers from earlier runs are converted too. A broken `blob:` image linked to a Spotify album is replaced with the
 cover Spotify's public oEmbed endpoint gives for that album.
 """
 
@@ -23,9 +25,12 @@ import json
 import re
 import sys
 import unicodedata
+from io import BytesIO
 import urllib.parse
 import urllib.request
 from pathlib import Path
+
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
@@ -34,7 +39,17 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; listenings-image-localizer)"}
 
 # [![alt](src)](link)  or  ![alt](src)
 IMG = re.compile(r"(\[)?!\[((?:[^\]\\]|\\.)*)\]\(([^)\s]+)\)(?:\s*\]\(([^)\s]+)\))?")
-EXT = {"image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp", "image/gif": ".gif"}
+MAX_SIZE = 1000  # px; covers show at most ~400px wide, this leaves room for retina and social previews
+QUALITY = 80
+
+
+def to_webp(data: bytes) -> bytes:
+    img = Image.open(BytesIO(data))
+    img = img.convert("RGBA" if img.mode in ("RGBA", "LA", "P") else "RGB")
+    img.thumbnail((MAX_SIZE, MAX_SIZE), Image.LANCZOS)
+    out = BytesIO()
+    img.save(out, "WEBP", quality=QUALITY, method=6)
+    return out.getvalue()
 
 
 def fetch(url):
@@ -63,6 +78,15 @@ def localize(path, dry):
     def replace(m):
         nonlocal count
         src, link = m.group(3), m.group(4)
+        if src.startswith("/images/covers/") and not src.endswith(".webp"):
+            old = ROOT / "static" / src.lstrip("/")  # an earlier JPG/PNG copy: convert it
+            if not old.exists() or dry:
+                return m.group(0)
+            new = old.with_suffix(".webp")
+            new.write_bytes(to_webp(old.read_bytes()))
+            old.unlink()
+            print(f"  {path.name}: {old.name} -> {new.name} ({new.stat().st_size // 1024} KB)")
+            return m.group(0).replace(src, src.rsplit(".", 1)[0] + ".webp", 1)
         if src.startswith("/"):
             return m.group(0)
         count += 1
@@ -84,8 +108,8 @@ def localize(path, dry):
                 if url == src:
                     raise
                 data, ctype = fetch(src)  # bigger size not available, take the original
-            ext = EXT.get(ctype) or Path(urllib.parse.urlparse(url).path).suffix.lower() or ".jpg"
-            name = f"{slug}{n}{ext}"
+            name = f"{slug}{n}.webp"
+            data = to_webp(data)
             (COVERS / name).write_bytes(data)
             print(f"  {path.name}: saved {name} ({len(data) // 1024} KB)")
         except Exception as e:

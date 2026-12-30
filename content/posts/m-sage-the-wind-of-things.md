@@ -7,7 +7,7 @@ description = "M. Sage - The Wind of Things: An album recommendation by Mark on 
 author = 'Mark'
 +++
 
-[![](/images/covers/m-sage-the-wind-of-things.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi27u26DjLc6ZfM_2nUNCBfCqbR3r40-Pt8aF-GH532auT6EAp7OQdk3msyuqX2uB8CotdA3EFaZ82HbbGi-8fIazzlMAv9z3AX-_74TLPg7RqxI4mzXAS0Ss7tQR_61eROyi6r1iUH7DZVzBIGzOXrIetT8tLi6_orQwwxOX4JwrEKl2QTsY19h8Z7hoBb/s640/thewindofthings.jpg)
+[![](/images/covers/m-sage-the-wind-of-things.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi27u26DjLc6ZfM_2nUNCBfCqbR3r40-Pt8aF-GH532auT6EAp7OQdk3msyuqX2uB8CotdA3EFaZ82HbbGi-8fIazzlMAv9z3AX-_74TLPg7RqxI4mzXAS0Ss7tQR_61eROyi6r1iUH7DZVzBIGzOXrIetT8tLi6_orQwwxOX4JwrEKl2QTsY19h8Z7hoBb/s640/thewindofthings.jpg)
 
  
 

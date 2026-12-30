@@ -7,7 +7,7 @@ description = "The Boney King of Nowhere - Everybody Knows (2024): An album reco
 author = 'Stef'
 +++
 
-[![](/images/covers/the-boney-king-of-nowhere-everybody-knows-2024.jpg)](https://open.spotify.com/album/4TSxrcY6rxsiCeTP4QlFEd?si=j6IbHd7BSYyiEd3Do-SnsA)[  
+[![](/images/covers/the-boney-king-of-nowhere-everybody-knows-2024.webp)](https://open.spotify.com/album/4TSxrcY6rxsiCeTP4QlFEd?si=j6IbHd7BSYyiEd3Do-SnsA)[  
 ](https://open.spotify.com/album/4TSxrcY6rxsiCeTP4QlFEd?si=j6IbHd7BSYyiEd3Do-SnsA)
 
 When I ride my bicycle through the Utrechtsestraat in Amsterdam, I often make two stops. At the thrift shop in Kerkstraat, and at the second-hand house and techno bins of Concerto record store. There are always gems to be found in both places, which I perhaps should have kept to myself. Anyway, earlier this month I walked into Concerto and was greeted by the music the salesperson had put on. Moving on to the second-hand section, I turned around and asked at the counter if this was something by Radiohead that I did not know of. I have a group of friends who are die-hard Radiohead fans, and they will probably judge me for this, but I’m one of those listeners who structurally ignore a few of their albums.

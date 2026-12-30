@@ -7,7 +7,7 @@ description = "Fabiano do Nascimento - Vila: An album recommendation by Stef on 
 author = 'Stef'
 +++
 
-[![](/images/covers/fabiano-do-nascimento-vila.jpg)](https://open.spotify.com/album/6irs8cDzSNLsy8UL0ZeAes?si=6WnPVBBOQMytknVpUOHM2g)
+[![](/images/covers/fabiano-do-nascimento-vila.webp)](https://open.spotify.com/album/6irs8cDzSNLsy8UL0ZeAes?si=6WnPVBBOQMytknVpUOHM2g)
 
   
 

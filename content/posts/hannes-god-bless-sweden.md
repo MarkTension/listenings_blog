@@ -7,7 +7,7 @@ description = "Hannes - God Bless Sweden: An album recommendation by Stef on why
 author = 'Stef'
 +++
 
-[![](/images/covers/hannes-god-bless-sweden.jpg)](https://open.spotify.com/album/58fHScs4YWTociyx6ekWff?si=8QtNtau7SZa5zzuJOggxLg)
+[![](/images/covers/hannes-god-bless-sweden.webp)](https://open.spotify.com/album/58fHScs4YWTociyx6ekWff?si=8QtNtau7SZa5zzuJOggxLg)
 
   
 

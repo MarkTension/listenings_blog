@@ -7,7 +7,7 @@ description = "Portishead - Roseland NYC live: An album recommendation by Camiel
 author = 'Camiel'
 +++
 
-![Roseland NYC Live 25 \(Remastered 2023\)". Album of Portishead buy or stream.  | HIGHRESAUDIO](/images/covers/portishead-roseland-nyc-live.jpg)
+![Roseland NYC Live 25 \(Remastered 2023\)". Album of Portishead buy or stream.  | HIGHRESAUDIO](/images/covers/portishead-roseland-nyc-live.webp)
 
  
 

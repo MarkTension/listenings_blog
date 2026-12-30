@@ -7,7 +7,7 @@ description = "Skee Mask - Compro: An album recommendation by Mark on why to lis
 author = 'Mark'
 +++
 
-[![](/images/covers/skee-mask-compro.jpg)](https://iliantape.bandcamp.com/album/itlp04-compro)
+[![](/images/covers/skee-mask-compro.webp)](https://iliantape.bandcamp.com/album/itlp04-compro)
 
 Skee Mask is known for a bunch of amazing releases on Ilian Tape. This is his second album, and it's incredible.
 

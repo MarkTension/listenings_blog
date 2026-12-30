@@ -7,7 +7,7 @@ description = "Personal Trainer - Human Assholes: An album recommendation by Ste
 author = 'Stef'
 +++
 
-[![](/images/covers/personal-trainer-human-assholes.jpg)](https://open.spotify.com/album/2aRRmGGBqVGIRiGprweImR?si=OxIIYWAiSk6vx8Qq3tRjnA)
+[![](/images/covers/personal-trainer-human-assholes.webp)](https://open.spotify.com/album/2aRRmGGBqVGIRiGprweImR?si=OxIIYWAiSk6vx8Qq3tRjnA)
 
   
 

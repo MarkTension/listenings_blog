@@ -7,7 +7,7 @@ description = "Gregory Uhlmann, Josh Johnson, Sam Wilkes - Uhlmann Johnson Wilke
 author = 'Mark'
 +++
 
-[![](/images/covers/gregory-uhlmann-josh-johnson-sam-wilkes-uhlmann-johnson-wilkes.jpg)](https://intlanthem.bandcamp.com/album/uhlmann-johnson-wilkes)
+[![](/images/covers/gregory-uhlmann-josh-johnson-sam-wilkes-uhlmann-johnson-wilkes.webp)](https://intlanthem.bandcamp.com/album/uhlmann-johnson-wilkes)
 
   
 

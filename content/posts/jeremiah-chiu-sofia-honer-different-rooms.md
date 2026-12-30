@@ -7,7 +7,7 @@ description = "Jeremiah Chiu & Sofia Honer - Different Rooms: An album recommend
 author = 'Mark'
 +++
 
-[![](/images/covers/jeremiah-chiu-sofia-honer-different-rooms.jpg)](https://intlanthem.bandcamp.com/album/different-rooms) 
+[![](/images/covers/jeremiah-chiu-sofia-honer-different-rooms.webp)](https://intlanthem.bandcamp.com/album/different-rooms) 
 
 Music-wise, this time of the year is my favorite time.   
 It’s all thanks to the end of the year lists that give me a proper tailwind.  

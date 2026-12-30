@@ -7,7 +7,7 @@ description = "Caribou - Honey: An album recommendation by Stef on why to listen
 author = 'Stef'
 +++
 
-[![](/images/covers/caribou-honey.jpg)](https://open.spotify.com/album/7uxfQPw7jZrMCwmFijglNT?si=u2hfY0smSGuqyCBK-4j6Ew)
+[![](/images/covers/caribou-honey.webp)](https://open.spotify.com/album/7uxfQPw7jZrMCwmFijglNT?si=u2hfY0smSGuqyCBK-4j6Ew)
 
   
 I don’t think this is Caribou’s best album, and I didn’t listen to it for a while after hearing the first time. However, after seeing the man on Best Kept Secret this year, I was impressed how well the music works live. Last weekend, a friend gave me the record as a birthday present and I got to revisit it. 

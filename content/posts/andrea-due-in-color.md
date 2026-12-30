@@ -7,7 +7,7 @@ description = "Andrea - Due In Color: An album recommendation by Mark on why to 
 author = 'Mark'
 +++
 
-[![](/images/covers/andrea-due-in-color.jpg) ](https://iliantape.bandcamp.com/album/itlp14-due-in-color)
+[![](/images/covers/andrea-due-in-color.webp) ](https://iliantape.bandcamp.com/album/itlp14-due-in-color)
 
  
 
@@ -29,4 +29,4 @@ Check it out on [Bandcamp](https://amendunes.bandcamp.com/album/freedom)
 
 Here's the photo I took:
 
-[![](/images/covers/andrea-due-in-color-2.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7sr5edXBM0Cpe6hwg_X1sfYcBHQJnfej_OvH5t9vsEspJxAWDxmgtt7OHPoEhGFEuO1IQXXY78MzZbmdb502KjzpxjP8jqNxEd4uzmQwCMhNSsUFn_M91H450FGtMutQpGhr1vcxQ44LdB6OR7lu1cmZsWhTKUWSLIl1gsP4ji3SJ-xRwnDrJU97pgKCX/s2279/R1-01347-012A.JPG)
+[![](/images/covers/andrea-due-in-color-2.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7sr5edXBM0Cpe6hwg_X1sfYcBHQJnfej_OvH5t9vsEspJxAWDxmgtt7OHPoEhGFEuO1IQXXY78MzZbmdb502KjzpxjP8jqNxEd4uzmQwCMhNSsUFn_M91H450FGtMutQpGhr1vcxQ44LdB6OR7lu1cmZsWhTKUWSLIl1gsP4ji3SJ-xRwnDrJU97pgKCX/s2279/R1-01347-012A.JPG)

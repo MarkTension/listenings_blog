@@ -7,7 +7,7 @@ description = "Sylvie - Sylvie: An album recommendation by Camiel on why to list
 author = 'Camiel'
 +++
 
-![](/images/covers/sylvie-sylvie.jpg)
+![](/images/covers/sylvie-sylvie.webp)
 
  
 

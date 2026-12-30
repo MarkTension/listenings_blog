@@ -7,7 +7,7 @@ description = "Tatsuro Yamashita - Artisan: An album recommendation by Mark on w
 author = 'Mark'
 +++
 
-[![](/images/covers/tatsuro-yamashita-artisan.jpg)](https://blogger.googleusercontent.com/img/a/AVvXsEhP44hgAOsqZI79B_RL2WQFXBjoS2w5H_Oe9GnbYenh13YvwTt9ZeYgl6PEfpoJ31HT22gl0tlUH5-iPLIbHCL0a01-3vqj2RAEv8NwEf0Qzrp_MNVc763r2xsWsWkBpqXuoOnyayW9G9zUD5Q4UEf3U24Sz6LnA7YbivseVqYhUkJ2FvukFW7o3yCfP8SR)
+[![](/images/covers/tatsuro-yamashita-artisan.webp)](https://blogger.googleusercontent.com/img/a/AVvXsEhP44hgAOsqZI79B_RL2WQFXBjoS2w5H_Oe9GnbYenh13YvwTt9ZeYgl6PEfpoJ31HT22gl0tlUH5-iPLIbHCL0a01-3vqj2RAEv8NwEf0Qzrp_MNVc763r2xsWsWkBpqXuoOnyayW9G9zUD5Q4UEf3U24Sz6LnA7YbivseVqYhUkJ2FvukFW7o3yCfP8SR)
 
   
 This summer was a little (too?) ambitious with long distance driving.   

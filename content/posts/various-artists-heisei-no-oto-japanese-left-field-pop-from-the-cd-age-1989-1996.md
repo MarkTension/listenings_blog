@@ -7,7 +7,7 @@ description = "Various Artists - Heisei No Oto (Japanese Left-Field Pop From The
 author = 'Stef'
 +++
 
-[![](/images/covers/various-artists-heisei-no-oto-japanese-left-field-pop-from-the-cd-age-1989-1996.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHzal__c95h9q0H1YWEQp1I2vta4iyE2oF1bl430a4Pz43mZXT3L6kJ-tEnx0eK4CzJY4SX2EV-_CLPPjNNvFKxUQEAl-uzSP2pgRMArOWK17_C9ihYS4Z6sY10j-P7HFgptfvyIMXLr5_B14K7dQnshCTtdcUe2uH5zwlCey05oiSVXxH1dRalwUxwd5m/s600/R-17774914-1615456522-8457.jpg)
+[![](/images/covers/various-artists-heisei-no-oto-japanese-left-field-pop-from-the-cd-age-1989-1996.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHzal__c95h9q0H1YWEQp1I2vta4iyE2oF1bl430a4Pz43mZXT3L6kJ-tEnx0eK4CzJY4SX2EV-_CLPPjNNvFKxUQEAl-uzSP2pgRMArOWK17_C9ihYS4Z6sY10j-P7HFgptfvyIMXLr5_B14K7dQnshCTtdcUe2uH5zwlCey05oiSVXxH1dRalwUxwd5m/s600/R-17774914-1615456522-8457.jpg)
 
   
 

@@ -7,7 +7,7 @@ description = "Otto Benson - Peanut: An album recommendation by Berry on why to 
 author = 'Berry'
 +++
 
-[![](/images/covers/otto-benson-peanut.jpg)](https://open.spotify.com/album/66IjsekRQdBbUDmANLR7ty?si=k48Pc4-fQXO7rGfhOxaulQ)
+[![](/images/covers/otto-benson-peanut.webp)](https://open.spotify.com/album/66IjsekRQdBbUDmANLR7ty?si=k48Pc4-fQXO7rGfhOxaulQ)
 
   
 

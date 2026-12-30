@@ -7,7 +7,7 @@ description = "Purelink - Signs: An album recommendation by Mark on why to liste
 author = 'Mark'
 +++
 
-[![](/images/covers/purelink-signs.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBDshrptDO8us7YyPNxtQA4AOfZdo12hfH8na8NyxN3LNU39OVnFJKo2lciZG1RYmwYFsLdRTkBQQ6m12xbXpOt6aOMvP5EH1i35YYXyzgqV30vDjU8hVCAWVxwLd7Jv1i5sL6ThBe8AnKiuZJCQhFCys13BWVSEA06wHrl12F7jELLIna-dftGeE4Sw5d/s700/signs.jpeg)  
+[![](/images/covers/purelink-signs.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBDshrptDO8us7YyPNxtQA4AOfZdo12hfH8na8NyxN3LNU39OVnFJKo2lciZG1RYmwYFsLdRTkBQQ6m12xbXpOt6aOMvP5EH1i35YYXyzgqV30vDjU8hVCAWVxwLd7Jv1i5sL6ThBe8AnKiuZJCQhFCys13BWVSEA06wHrl12F7jELLIna-dftGeE4Sw5d/s700/signs.jpeg)  
 ---  
 [Spotify](https://open.spotify.com/album/3zNIvAqUBm5kRdvISQlLVH), [Bandcamp](https://purelink.bandcamp.com/album/signs)  
   

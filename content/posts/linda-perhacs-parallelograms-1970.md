@@ -7,7 +7,7 @@ description = "Linda Perhacs - Parallelograms (1970): An album recommendation by
 author = 'Camiel'
 +++
 
-[![](/images/covers/linda-perhacs-parallelograms-1970.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu7_1Kr09kDpczLqegxZvgsNDBncGeBbEACuIyg4I2nb9Kbp7yYObvBRl5OiYliHeHzBpIKvzXaobCsyvB4KGTCHEtjt4mdhw9Xxcml3GUY5ZaB3cRLKxflTbR1KIGkZDMzew853MWyogMuuHXXulrxms8g1Y7J-JNNwpXN7krw2A-0wMDynK0oKJTBlhu/s557/parallel.jpg)  
+[![](/images/covers/linda-perhacs-parallelograms-1970.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu7_1Kr09kDpczLqegxZvgsNDBncGeBbEACuIyg4I2nb9Kbp7yYObvBRl5OiYliHeHzBpIKvzXaobCsyvB4KGTCHEtjt4mdhw9Xxcml3GUY5ZaB3cRLKxflTbR1KIGkZDMzew853MWyogMuuHXXulrxms8g1Y7J-JNNwpXN7krw2A-0wMDynK0oKJTBlhu/s557/parallel.jpg)  
 ---  
 [Spotify](https://open.spotify.com/album/53cxrg7kbFQxDizY0kcDQo), [Bandcamp](https://lindaperhacs.bandcamp.com/album/parallelograms)  
   

@@ -7,7 +7,7 @@ description = "Anthony Calonico - Spacious Heart: An album recommendation by Mar
 author = 'Mark'
 +++
 
-[![](/images/covers/anthony-calonico-spacious-heart.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzbxtUi8J1JA6nLffpBtejXX6Qk4eo9DcC8e4LPAQaIKbEeTr8ccZl6PEPVXttggG3y70svsO6jHh5C2xrmROvMRPRsGYSFvwwqk0-1dQy4jtYRcfBIbvPmdyBpWpyUE15p9S1h0Mp7OFrwNrT8LdwrOzBlRVj6vB3VQuWdgoN8SapLqezXOPBOOKq9FRV/s700/spaciousheart.jpeg)
+[![](/images/covers/anthony-calonico-spacious-heart.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgzbxtUi8J1JA6nLffpBtejXX6Qk4eo9DcC8e4LPAQaIKbEeTr8ccZl6PEPVXttggG3y70svsO6jHh5C2xrmROvMRPRsGYSFvwwqk0-1dQy4jtYRcfBIbvPmdyBpWpyUE15p9S1h0Mp7OFrwNrT8LdwrOzBlRVj6vB3VQuWdgoN8SapLqezXOPBOOKq9FRV/s700/spaciousheart.jpeg)
 
 That late summer feeling. Sad about the summer passing, still some occasional dips in the lake, and a pulling inwards.  
   

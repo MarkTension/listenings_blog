@@ -7,7 +7,7 @@ description = "Mytron - Propellor: An album recommendation on why to listen to t
 author = 'Stef'
 +++
 
-[![](/images/covers/mytron-propellor.jpg)](https://open.spotify.com/album/2gsN8G1vWmeTWeXHj7PBa5?si=amgS74GxQmKD5rDavPZYow)
+[![](/images/covers/mytron-propellor.webp)](https://open.spotify.com/album/2gsN8G1vWmeTWeXHj7PBa5?si=amgS74GxQmKD5rDavPZYow)
 
 _"I got sugar for your monkeeheeheehee"_  
   

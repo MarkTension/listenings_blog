@@ -7,7 +7,7 @@ description = "Huerco S. - For Those Of You Who Have Never (And Also Those Who H
 author = 'Mark'
 +++
 
-![For Those of You Who Have Never \(And Also Those Who Have\) - Wikipedia](/images/covers/huerco-s-for-those-of-you-who-have-never-and-also-those-who-have.jpg)
+![For Those of You Who Have Never \(And Also Those Who Have\) - Wikipedia](/images/covers/huerco-s-for-those-of-you-who-have-never-and-also-those-who-have.webp)
 
   
 For almost a month I’ve mainly been listening to [dub-techno mixes](https://www.youtube.com/driftdeeper). They’re great, but also symptomatic of spending too little time to discover new stuff.  

@@ -7,7 +7,7 @@ description = "Way Dynamic - Massive Shoe: An album recommendation by Berry on w
 author = 'Berry'
 +++
 
-[](https://open.spotify.com/album/2zaIMRTlztlfkxLoo5nPtf?si=OTNsL0F3QE-UdbDMPbhHSQ)[![](/images/covers/way-dynamic-massive-shoe.jpg)](https://open.spotify.com/album/7iOuhPNM8lxGVLBO9Jz9lL?si=R4ra0rouS-yNQkBKLSKzdw)
+[](https://open.spotify.com/album/2zaIMRTlztlfkxLoo5nPtf?si=OTNsL0F3QE-UdbDMPbhHSQ)[![](/images/covers/way-dynamic-massive-shoe.webp)](https://open.spotify.com/album/7iOuhPNM8lxGVLBO9Jz9lL?si=R4ra0rouS-yNQkBKLSKzdw)
 
   
 

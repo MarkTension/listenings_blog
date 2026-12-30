@@ -6,7 +6,7 @@ description = "Il Quadro di Troisi - Il Quadro di Troisi: An album recommendatio
 
 +++
 
-[![](/images/covers/il-quadro-di-troisi-il-quadro-di-troisi.jpg)](https://open.spotify.com/album/4jSXeII5Vv1ODLIbk2ksCZ?si=bXcgwSdLTI-t3domFRHUPg)
+[![](/images/covers/il-quadro-di-troisi-il-quadro-di-troisi.webp)](https://open.spotify.com/album/4jSXeII5Vv1ODLIbk2ksCZ?si=bXcgwSdLTI-t3domFRHUPg)
 
   
 

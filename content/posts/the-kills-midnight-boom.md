@@ -7,7 +7,7 @@ description = "The Kills - Midnight Boom: An album recommendation by Camiel on w
 author = 'Camiel'
 +++
 
-****![The Kills - Midnight Boom - Amazon.com Music](/images/covers/the-kills-midnight-boom.jpg)
+****![The Kills - Midnight Boom - Amazon.com Music](/images/covers/the-kills-midnight-boom.webp)
 
   
 

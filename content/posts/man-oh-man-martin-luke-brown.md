@@ -7,7 +7,7 @@ description = "man oh man! - Martin Luke Brown: An album recommendation by Camie
 author = 'Camiel'
 +++
 
-[![](/images/covers/man-oh-man-martin-luke-brown.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI7cZXwXG3ecb_98yBo3oMDQCXKCF2JgQVn69gY46LjhxWxZ_FSsJDn1Hrd4Eoi0EmyqphW824OGGaDSOe_gVA7v1F5TK-aLcdqqV5U-RxmYVz2vnpbO0iRisvZQLDOOm0w6UAWVzeSKUtNj3YXyR2qwth48EiBwkaqz424TMJnlwGU0G6aOEnjEiaQSFX/s700/a2029052367_16.jpg)
+[![](/images/covers/man-oh-man-martin-luke-brown.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjI7cZXwXG3ecb_98yBo3oMDQCXKCF2JgQVn69gY46LjhxWxZ_FSsJDn1Hrd4Eoi0EmyqphW824OGGaDSOe_gVA7v1F5TK-aLcdqqV5U-RxmYVz2vnpbO0iRisvZQLDOOm0w6UAWVzeSKUtNj3YXyR2qwth48EiBwkaqz424TMJnlwGU0G6aOEnjEiaQSFX/s700/a2029052367_16.jpg)
 
   
 

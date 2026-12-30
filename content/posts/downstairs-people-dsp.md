@@ -7,7 +7,7 @@ description = "Downstairs People - DSP: An album recommendation by Mark on why t
 author = 'Mark'
 +++
 
-![](/images/covers/downstairs-people-dsp.jpg)   
+![](/images/covers/downstairs-people-dsp.webp)   
 
 
   

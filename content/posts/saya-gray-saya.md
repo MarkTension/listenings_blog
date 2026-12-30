@@ -7,7 +7,7 @@ description = "Saya Gray - SAYA: An album recommendation by Camiel on why to lis
 author = 'Camiel'
 +++
 
-![](/images/covers/saya-gray-saya.jpg)
+![](/images/covers/saya-gray-saya.webp)
 
 Now that the sunny weather seems to have left us, it is time to bring back those vibes with Saya Gray’s deliciously breezy, yet intricately layered latest album, released last February. The melodies are both meticulous and meandering and fit in perfectly with the crisp and layered production. It’s poppy, organic, clever and effortless at the same time. 
 

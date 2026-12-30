@@ -7,7 +7,7 @@ description = "John Talabot - Fin: An album recommendation by Stef on why to lis
 author = 'Stef'
 +++
 
-[![](/images/covers/john-talabot-fin.jpg)](https://open.spotify.com/album/4esRg2sry34w2G0HT7jcLI?si=6Kmftl1pSOijnSFdZ1ktOg)
+[![](/images/covers/john-talabot-fin.webp)](https://open.spotify.com/album/4esRg2sry34w2G0HT7jcLI?si=6Kmftl1pSOijnSFdZ1ktOg)
 
   
 

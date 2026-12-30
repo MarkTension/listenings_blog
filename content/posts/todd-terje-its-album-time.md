@@ -7,7 +7,7 @@ description = "Todd Terje - It's Album Time: An album recommendation by Stef on 
 author = 'Stef'
 +++
 
-[![](/images/covers/todd-terje-its-album-time.png)](https://open.spotify.com/album/058No4Kiz8r284NwzBSBC2?si=DDI4IhqxQOyJmz_8M4pUag)
+[![](/images/covers/todd-terje-its-album-time.webp)](https://open.spotify.com/album/058No4Kiz8r284NwzBSBC2?si=DDI4IhqxQOyJmz_8M4pUag)
 
   
 

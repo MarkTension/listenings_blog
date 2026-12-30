@@ -7,7 +7,7 @@ description = "Black Devil Disco Club - Black Devil Disco Club: An album recomme
 author = 'Stef'
 +++
 
-[![](/images/covers/black-devil-disco-club-black-devil-disco-club.jpg)](https://open.spotify.com/album/5ai3pukH5X6fTBpDK5PFvO?si=f6z3BpuwRtiZFJXYPey1PA)
+[![](/images/covers/black-devil-disco-club-black-devil-disco-club.webp)](https://open.spotify.com/album/5ai3pukH5X6fTBpDK5PFvO?si=f6z3BpuwRtiZFJXYPey1PA)
 
  
 

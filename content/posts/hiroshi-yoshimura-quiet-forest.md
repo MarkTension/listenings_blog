@@ -7,7 +7,7 @@ description = "Hiroshi Yoshimura - Quiet Forest: An album recommendation by Mark
 author = 'Mark'
 +++
 
-[![](/images/covers/hiroshi-yoshimura-quiet-forest.jpg)](https://hiroshi-yoshimura.bandcamp.com/album/quiet-forest)
+[![](/images/covers/hiroshi-yoshimura-quiet-forest.webp)](https://hiroshi-yoshimura.bandcamp.com/album/quiet-forest)
 
   
 

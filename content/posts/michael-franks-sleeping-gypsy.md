@@ -7,7 +7,7 @@ description = "Michael Franks - Sleeping Gypsy: An album recommendation by Berry
 author = 'Berry'
 +++
 
-[](https://song.link/nl/i/1528519981)[![](/images/covers/michael-franks-sleeping-gypsy.jpg)](http://album.link/s/4z3AgcuD8k8rkzXjdDw1ry)
+[](https://song.link/nl/i/1528519981)[![](/images/covers/michael-franks-sleeping-gypsy.webp)](http://album.link/s/4z3AgcuD8k8rkzXjdDw1ry)
 
   
 

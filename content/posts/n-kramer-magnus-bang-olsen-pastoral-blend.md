@@ -7,7 +7,7 @@ description = "N Kramer & Magnus Bang Olsen - Pastoral Blend: An album recommend
 author = 'Mark'
 +++
 
-[![](/images/covers/n-kramer-magnus-bang-olsen-pastoral-blend.jpg)](https://music-from-memory.bandcamp.com/album/pastoral-blend)
+[![](/images/covers/n-kramer-magnus-bang-olsen-pastoral-blend.webp)](https://music-from-memory.bandcamp.com/album/pastoral-blend)
 
   
 

@@ -7,7 +7,7 @@ description = "Neil Young - Tonight's the Night: An album recommendation by Cami
 author = 'Camiel'
 +++
 
-[![](/images/covers/neil-young-tonights-the-night.png)](https://open.spotify.com/album/2wjrhhAibIUwC40oFMALtr?si=e1dfd5f8d96f4d2c)
+[![](/images/covers/neil-young-tonights-the-night.webp)](https://open.spotify.com/album/2wjrhhAibIUwC40oFMALtr?si=e1dfd5f8d96f4d2c)
 
   
 

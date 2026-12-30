@@ -7,7 +7,7 @@ description = "Don Ray - The Garden of Love: An album recommendation by Stef on 
 author = 'Stef'
 +++
 
-[![](/images/covers/don-ray-the-garden-of-love.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihyphenhyphenA0us5yEj9oMu8ucJ6GvBNbWavok5Wi4zJ9hzDT_2CI6idAchH9_ldxW3FQuvPgLGXq9THubYcC5zERnbuMrp3nBDlvrLt2cHjr_JvZ-_qljdFtADqA5McFO-L8f_AKy69Tf2NfTI_McG3Iie68mnsZ2ph2rFazNWfqEAgRnXdeqmD9Gg-PeprhZrYg/s1200/a0982378495_10.jpg)
+[![](/images/covers/don-ray-the-garden-of-love.webp)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihyphenhyphenA0us5yEj9oMu8ucJ6GvBNbWavok5Wi4zJ9hzDT_2CI6idAchH9_ldxW3FQuvPgLGXq9THubYcC5zERnbuMrp3nBDlvrLt2cHjr_JvZ-_qljdFtADqA5McFO-L8f_AKy69Tf2NfTI_McG3Iie68mnsZ2ph2rFazNWfqEAgRnXdeqmD9Gg-PeprhZrYg/s1200/a0982378495_10.jpg)
 
   
 

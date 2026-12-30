@@ -7,7 +7,7 @@ description = "Amen Dunes - Freedom: An album recommendation by Stef on why to l
 author = 'Stef'
 +++
 
-[![](/images/covers/amen-dunes-freedom.png)](https://open.spotify.com/album/1U3eCqaFcgjZwdSgOg8jDW?si=ZtB7W-d2QyOC8yJ82LOcEw)
+[![](/images/covers/amen-dunes-freedom.webp)](https://open.spotify.com/album/1U3eCqaFcgjZwdSgOg8jDW?si=ZtB7W-d2QyOC8yJ82LOcEw)
 
 Today, on May 5th, we celebrate freedom in The Netherlands. Exactly 80 years ago the German occupation ended. 
 

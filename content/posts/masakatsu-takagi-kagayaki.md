@@ -7,7 +7,7 @@ description = "Masakatsu Takagi - Kagayaki: An album recommendation by Camiel on
 author = 'Camiel'
 +++
 
-[![Kagayaki - Album by Masakatsu Takagi | Spotify](/images/covers/masakatsu-takagi-kagayaki.jpg)](https://open.spotify.com/album/7yEDBij1NpufZrHxbJlhGc?si=Wkakh4S3RBiEGKhTvyl1tQ)
+[![Kagayaki - Album by Masakatsu Takagi | Spotify](/images/covers/masakatsu-takagi-kagayaki.webp)](https://open.spotify.com/album/7yEDBij1NpufZrHxbJlhGc?si=Wkakh4S3RBiEGKhTvyl1tQ)
 
 Masakatsu Takagi made this album when he moved from the city to a small village in Japanese mountains. Such a Wikipedia-entry-style introduction usually isn't that informative when describing music, but for this album I just had to start with this information, as it radiates wholesome small community life.   
   

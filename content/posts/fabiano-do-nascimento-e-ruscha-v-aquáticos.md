@@ -9,7 +9,7 @@ author = 'Berry'
 
 [](http://album.link/s/4z3AgcuD8k8rkzXjdDw1ry)
 
-[](http://album.link/s/4z3AgcuD8k8rkzXjdDw1ry)[![](/images/covers/fabiano-do-nascimento-e-ruscha-v-aquaticos.jpg)](https://album.link/nl/i/1853608428)
+[](http://album.link/s/4z3AgcuD8k8rkzXjdDw1ry)[![](/images/covers/fabiano-do-nascimento-e-ruscha-v-aquaticos.webp)](https://album.link/nl/i/1853608428)
 
   
 

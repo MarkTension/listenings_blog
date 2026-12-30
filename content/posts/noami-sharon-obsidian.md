@@ -7,7 +7,7 @@ description = "Noami Sharon - Obsidian: An album recommendation by Stef on why t
 author = 'Stef'
 +++
 
-[![](/images/covers/noami-sharon-obsidian.jpg)](https://open.spotify.com/album/4545KLMxMvi6RBnNRe58t6?si=6okS2eXSRPuCodK_qtinmg)
+[![](/images/covers/noami-sharon-obsidian.webp)](https://open.spotify.com/album/4545KLMxMvi6RBnNRe58t6?si=6okS2eXSRPuCodK_qtinmg)
 
  
 
