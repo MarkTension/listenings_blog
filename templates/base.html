@@ -4,40 +4,82 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% set page_title = page.title if page and page.title and url != "/" else title %}
-  <title>{% if page_title and page_title != site.title %}{{ page_title }} | {% endif %}{{ site.title }}</title>
-  {% set desc = (page.description if page and page.description) or site.description %}
+  {% set is_post = page and page.is_post and page.date %}
+  {# Posts: "Artist – Album (1970) album recommendation | Listenings" #}
+  {% set full_title = page.seo_title if is_post else page_title %}
+  <title>{% if full_title and full_title != site.title %}{{ full_title }} | {% endif %}{{ site.title }}{% if url == "/" %} – album recommendations &amp; reviews{% endif %}</title>
+  {% set desc = (page.seo_description if page and page.seo_description) or site.description %}
   <meta name="description" content="{{ desc }}">
   <link rel="canonical" href="{{ url | abs }}">
-  <meta property="og:title" content="{{ page_title or site.title }}">
+  <meta property="og:title" content="{{ full_title or site.title }}">
   <meta property="og:description" content="{{ desc }}">
   <meta property="og:url" content="{{ url | abs }}">
   <meta property="og:site_name" content="{{ site.title }}">
   <meta property="og:locale" content="{{ site.language | replace('-', '_') }}">
-  {% if page and page.image %}<meta property="og:image" content="{{ page.image }}">{% endif %}
+  {% set og_image = (page.image if page and page.image else site.share_image) | abs %}
+  <meta property="og:image" content="{{ og_image }}">
+  {% if is_post %}<meta property="og:image:alt" content="{{ page.cover_alt }}">{% endif %}
   <meta name="twitter:card" content="{{ 'summary_large_image' if page and page.image else 'summary' }}">
-  {% set is_post = page and page.section == "posts" and page.date %}
+  {% set org = {
+    "@type": "Organization",
+    "@id": "/#organization" | abs,
+    "name": site.title,
+    "url": "/" | abs,
+    "description": site.description,
+    "logo": {"@type": "ImageObject", "url": site.share_image | abs},
+    "sameAs": site.same_as or None,
+  } %}
+  {% set website = {
+    "@type": "WebSite",
+    "@id": "/#website" | abs,
+    "name": site.title,
+    "url": "/" | abs,
+    "description": site.description,
+    "inLanguage": site.language,
+    "publisher": {"@id": "/#organization" | abs},
+  } %}
   {% if is_post %}
   <meta property="og:type" content="article">
   <meta property="article:published_time" content="{{ page.date.isoformat() }}">
+  <meta property="article:section" content="Album reviews">
   {% if page.author %}<meta name="author" content="{{ page.author }}">{% endif %}
-  <script type="application/ld+json">
-  {{ {
-    "@context": "https://schema.org",
+  {% set album = {
+    "@type": "MusicAlbum",
+    "name": page.album,
+    "byArtist": {"@type": "MusicGroup", "name": page.artist} if page.artist else None,
+    "datePublished": page.year | string if page.year else None,
+    "image": page.image | abs if page.image else None,
+  } %}
+  {% set article = {
     "@type": "BlogPosting",
-    "headline": page.title,
+    "@id": url | abs ~ "#article",
+    "headline": (page.artist ~ " – " ~ page.album if page.artist else page.title) ~ ": album review",
+    "name": page.title,
     "description": desc,
+    "articleSection": "Album reviews",
+    "keywords": ["album review", "album recommendation", page.artist, page.album] | select | list,
+    "about": album,
     "datePublished": page.date.isoformat(),
+    "dateModified": page.date.isoformat(),
     "author": {"@type": "Person", "name": page.author, "url": page.author_url | abs} if page.author else None,
-    "image": page.image,
+    "image": page.image | abs if page.image else None,
     "url": url | abs,
     "mainEntityOfPage": url | abs,
-    "publisher": {"@type": "Organization", "name": site.title, "logo": {"@type": "ImageObject", "url": "/images/listenings_logo.webp" | abs}},
-  } | tojson }}
+    "inLanguage": site.language,
+    "isPartOf": {"@id": "/#website" | abs},
+    "publisher": {"@id": "/#organization" | abs},
+  } %}
+  <script type="application/ld+json">
+  {{ {"@context": "https://schema.org", "@graph": [org, website, article]} | compact | tojson }}
   </script>
   {% else %}
   <meta property="og:type" content="website">
+  <script type="application/ld+json">
+  {{ {"@context": "https://schema.org", "@graph": [org, website]} | compact | tojson }}
+  </script>
   {% endif %}
   <link rel="alternate" type="application/rss+xml" href="/index.xml" title="{{ site.title }}">
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="{{ site.title }} for LLMs">
   <link rel="icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

@@ -7,7 +7,7 @@ description = "Mabe Fratti & Bill Orcutt - Almost Waking: An album recommendatio
 author = 'Berry'
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjqUhA_p94GrU28MgwSLrvf4nJy9Pa8CRKbzwUmrgSiBnhQRy2JTSwDqzfarBGMf1Rh_sjEro35UQloHDNefSu5h80PVtCxt508QisenVDXPfmrVsOe3GCSwEQMpRFT3ZKYfLoMhzdsPS_eulgIKvnvnZuGT_77yA5jFYG6lC1sE-G-Tjf9UQ1x6NJMnrqa/w320-h320/fratti%20orcutt.jpg)](https://open.spotify.com/album/2Eepx7kt4gbeqYIOGjUOw2?si=O4XcuLSITSSqGy32Mx8VsQ)
+[![](/images/covers/mabe-fratti-bill-orcutt-almost-waking.jpg)](https://open.spotify.com/album/2Eepx7kt4gbeqYIOGjUOw2?si=O4XcuLSITSSqGy32Mx8VsQ)
 
   
   

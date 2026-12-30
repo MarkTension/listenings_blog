@@ -7,7 +7,7 @@ description = "Fabiano do Nascimento - Vila: An album recommendation by Stef on 
 author = 'Stef'
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuLtnSobTH_-vZRy98eY6wTuUwdOq0HuB7V6P7yW1g4sU9TLynSqBCLvJMA86q-UK-2sKSa0VOcKsoDtgRQkJ2U_GsC4Q-iCB1KhdcmLLJMLwwPh742K7l4sIJ_fUrFNXyh96Dq3M7YuoYa4vf1OZagqcpg7e_DRJnEIqgpUZa4CGBwGzmOHolOShSqdE/s320/Fabiano-Do-Nascimento-Vittor-Santos-Orchestra-Vila.webp)](https://open.spotify.com/album/6irs8cDzSNLsy8UL0ZeAes?si=6WnPVBBOQMytknVpUOHM2g)
+[![](/images/covers/fabiano-do-nascimento-vila.jpg)](https://open.spotify.com/album/6irs8cDzSNLsy8UL0ZeAes?si=6WnPVBBOQMytknVpUOHM2g)
 
   
 

@@ -7,7 +7,7 @@ description = "Widowspeak - Roses: An album recommendation by Camiel on why to l
 author = 'Camiel'
 +++
 
-[![](blob:https://www.blogger.com/814f371b-252c-46a2-b53a-a1e036494f92)](https://open.spotify.com/album/2BN4p5eqhjLPUc17RGAogQ?si=pUk84ZClROKEJJvju6nwYg)
+[![](/images/covers/widowspeak-roses.jpg)](https://open.spotify.com/album/2BN4p5eqhjLPUc17RGAogQ?si=pUk84ZClROKEJJvju6nwYg)
 
   
 

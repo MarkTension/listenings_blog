@@ -9,7 +9,7 @@ author = 'Berry'
 
 [](http://album.link/s/4z3AgcuD8k8rkzXjdDw1ry)
 
-[](http://album.link/s/4z3AgcuD8k8rkzXjdDw1ry)[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjW7rRZhe1EdMZCwWJAg46Ugah4_y7nYcgFlbLAG6au_BuJSuq7JsKpvksS2ea_6FDbvmSrq5nY2ypF9Rc-eoR7ecr8f9ehoNtPBC9roI2WQIKn1AnbLdcT03Xs51zrMU-zZzTLkH6csI7rqm44o0X8-bdN-YT-4qoiSCxeObo5AtVY-835Tw0ruTPguJvf/w320-h320/image.png)](https://album.link/nl/i/1853608428)
+[](http://album.link/s/4z3AgcuD8k8rkzXjdDw1ry)[![](/images/covers/fabiano-do-nascimento-e-ruscha-v-aquaticos.jpg)](https://album.link/nl/i/1853608428)
 
   
 

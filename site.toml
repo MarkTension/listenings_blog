@@ -6,6 +6,17 @@ base_url = "https://www.listenings.nl/"
 language = "en-us"
 google_analytics = "G-TLSDKGX71H"   # only included in the real build, not in `serve`
 logo = "/images/logo.svg"   # animated; regenerate with: uv run tools/make_logo.py
+share_image = "/images/listenings_logo_big.webp"   # social preview for pages without a cover; also the Organization logo
+
+# Our profiles elsewhere (Instagram, Mailchimp archive, Bluesky, ...). Listed as "sameAs" in the
+# structured data so search engines and LLMs know they're all the same Listenings.
+same_as = [
+  # "https://www.instagram.com/<our-handle>/",
+]
+
+# IndexNow: tells Bing (which powers ChatGPT search), Yandex, Seznam etc. about new posts on every deploy.
+# The key is public on purpose: it's served at /<key>.txt to prove we own the site.
+indexnow_key = "5b224f6db181dc9f58040362b7f347a2"
 
 # Navigation menu, in order.
 menu = [

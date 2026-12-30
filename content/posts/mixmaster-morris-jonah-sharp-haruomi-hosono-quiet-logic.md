@@ -7,7 +7,7 @@ description = "Mixmaster Morris, Jonah Sharp, Haruomi Hosono - Quiet Logic: An a
 author = 'Mark'
 +++
 
-![Quiet Logic | Mixmaster Morris, Jonah Sharp, Haruomi Hosono | WRWTFWW  Records](https://f4.bcbits.com/img/0034330141_71.jpg)   
+![Quiet Logic | Mixmaster Morris, Jonah Sharp, Haruomi Hosono | WRWTFWW  Records](/images/covers/mixmaster-morris-jonah-sharp-haruomi-hosono-quiet-logic.jpg)   
 
 
 Last 2 weeks I was on a little roadtrip through Japan. Many albums, mixes and songs were played, but the greatest discovery for me during this time was Quiet Logic.

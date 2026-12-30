@@ -7,7 +7,7 @@ description = "John Maus - We Must Become the Pitiless Censors of Ourselves: An 
 author = 'Stef'
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4DgNo8cikDtVZ-k-w0tP9ugx1zek45IyR-pxghskFjbzlZgXuMkD6eIgSG2ieQmIG6kGcThixmSxKgLrZsjNhs1Cj04DVOXxAMpbdzKgACUJIO0bBUZfZ6sCgcGIDjLQEzaEx0jSDU_HBpYHkKj4jTtht6g74unxOYgN2PlRW-GL-bxLBFGIzg2bWHgU/s320/a2118947811_10.jpg)](https://open.spotify.com/album/2vVA27QZ0iEJlIvrAxiFqq?si=MqauanYjR3qb16fqCCRAKw)
+[![](/images/covers/john-maus-we-must-become-the-pitiless-censors-of-ourselves.jpg)](https://open.spotify.com/album/2vVA27QZ0iEJlIvrAxiFqq?si=MqauanYjR3qb16fqCCRAKw)
 
   
 

@@ -7,7 +7,7 @@ description = "James Krivchenia - Performing Belief: An album recommendation by 
 author = 'Berry'
 +++
 
-[![](https://blogger.googleusercontent.com/img/a/AVvXsEhlCT1c3k64pdOf7oNVaV5OlKKrP5TOdmv8HHANrWabXgKv1CGjGgA9btHq1iGg8dJ6Xgq6YG3TPiS5Df8FBR1ZFtpUtxEaVEDId1I2Is1S0BRaKvFvv_pHgB9RHq0ERis54H8wHJMMS5nAGxj1P8iHTaQTBWos6lwiUdkRcBacejXw6huYtFHfsEHf-_i7=w320-h320)](https://blogger.googleusercontent.com/img/a/AVvXsEhlCT1c3k64pdOf7oNVaV5OlKKrP5TOdmv8HHANrWabXgKv1CGjGgA9btHq1iGg8dJ6Xgq6YG3TPiS5Df8FBR1ZFtpUtxEaVEDId1I2Is1S0BRaKvFvv_pHgB9RHq0ERis54H8wHJMMS5nAGxj1P8iHTaQTBWos6lwiUdkRcBacejXw6huYtFHfsEHf-_i7)
+[![](/images/covers/james-krivchenia-performing-belief.png)](https://blogger.googleusercontent.com/img/a/AVvXsEhlCT1c3k64pdOf7oNVaV5OlKKrP5TOdmv8HHANrWabXgKv1CGjGgA9btHq1iGg8dJ6Xgq6YG3TPiS5Df8FBR1ZFtpUtxEaVEDId1I2Is1S0BRaKvFvv_pHgB9RHq0ERis54H8wHJMMS5nAGxj1P8iHTaQTBWos6lwiUdkRcBacejXw6huYtFHfsEHf-_i7)
 
   
 

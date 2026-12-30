@@ -7,7 +7,7 @@ description = "Ike Zwanikken - Greed Gave Me A Lily: An album recommendation by 
 author = 'Mark'
 +++
 
-![](https://f4.bcbits.com/img/a3851090955_16.jpg)   
+![](/images/covers/ike-zwanikken-greed-gave-me-a-lily.jpg)   
 
 
 Now why I love this album so much might be the same reason as why I'm blown away by David Lynch movies; They never fully disclose the situation. There's just a deep unknown with different forces at play, which I'll never understand. I'm just somewhere on the surface of it, blissfully being pulled along, meandering between scary / loving / funny. 

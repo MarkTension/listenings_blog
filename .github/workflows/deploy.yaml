@@ -34,3 +34,15 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+  indexnow:
+    # Tell Bing & co. which pages changed. Never fails the deploy.
+    runs-on: ubuntu-latest
+    needs: deploy
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v6
+      - run: sleep 30   # give the CDN a moment so the key file is live
+      - run: uv run tools/indexnow.py --since "${{ github.event.before }}"

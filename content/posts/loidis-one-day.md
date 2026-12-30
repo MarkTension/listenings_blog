@@ -7,7 +7,7 @@ description = "Loidis - One Day: An album recommendation by Mark on why to liste
 author = 'Mark'
 +++
 
-[![](https://f4.bcbits.com/img/a1324216119_16.jpg)](https://huercosplonk.bandcamp.com/album/one-day)  
+[![](/images/covers/loidis-one-day.jpg)](https://huercosplonk.bandcamp.com/album/one-day)  
 ---  
   
   

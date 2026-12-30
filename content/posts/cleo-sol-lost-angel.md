@@ -7,7 +7,7 @@ description = "Cleo Sol - Lost Angel: An album recommendation by Camiel on why t
 author = 'Camiel'
 +++
 
-![Gold | Cleo Sol](https://f4.bcbits.com/img/a4292441278_65)
+![Gold | Cleo Sol](/images/covers/cleo-sol-lost-angel.jpg)
 
 I was planning on recommending some serious, lightly sad autumn album to usher in the new season, but this September weekend is giving off very summery vibes here in Amsterdam. That's why I've decided to go with that flow and share this perfect late-summer album with you.
 

@@ -7,7 +7,7 @@ description = "Letta Mbulu - In The Music The Village Never Ends: An album recom
 author = 'Stef'
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBHcMg6LRNslOTkaeGyCA-14IYNl4XghF5f1sEjiH0D-kHkQSezmTK0-M3Obha0LCf6JTfeMKKnhACb5dF9QFpio6Zhgv9BWk-edciSsZN_LMGdxJDCxE5pIPJaFPRIOzHRgArtMmI-ecmMOebxFD7K1Rk1MAODweAEmGvPiBPV7msSdxmsQyCFFQIm3E/s320/R-6683813-1431883840-6077.jpg)](https://open.spotify.com/album/2RtJZfZgfyyW8OzxWRCHaR?si=gYjgYgJxQ3GhMZcVz245yQ)
+[![](/images/covers/letta-mbulu-in-the-music-the-village-never-ends.jpg)](https://open.spotify.com/album/2RtJZfZgfyyW8OzxWRCHaR?si=gYjgYgJxQ3GhMZcVz245yQ)
 
   
 

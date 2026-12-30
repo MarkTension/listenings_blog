@@ -7,7 +7,7 @@ description = "Headache - Thank You For Almost Everything: An album recommendati
 author = 'Camiel'
 +++
 
-[![](https://blogger.googleusercontent.com/img/a/AVvXsEiYQAqfXaALvbYwC0r48GL5SOpo-sTjGx193H8hiHhqxjX1WA9iBNSZN4N5hmrdaApaAnuGfzhoHjE1llrVwJpvU2sxt3b0Ir1T-O8B8ELR9h5XM_woaT4RziZYaZVRu18D1EBmX6gARSDlFcNFjkz_P1DeQ7Hl7tcWxg3Zzx0Z-IX6HsOrutg5V1KffZzb=w320-h320)](https://blogger.googleusercontent.com/img/a/AVvXsEiYQAqfXaALvbYwC0r48GL5SOpo-sTjGx193H8hiHhqxjX1WA9iBNSZN4N5hmrdaApaAnuGfzhoHjE1llrVwJpvU2sxt3b0Ir1T-O8B8ELR9h5XM_woaT4RziZYaZVRu18D1EBmX6gARSDlFcNFjkz_P1DeQ7Hl7tcWxg3Zzx0Z-IX6HsOrutg5V1KffZzb)
+[![](/images/covers/headache-thank-you-for-almost-everything.png)](https://blogger.googleusercontent.com/img/a/AVvXsEiYQAqfXaALvbYwC0r48GL5SOpo-sTjGx193H8hiHhqxjX1WA9iBNSZN4N5hmrdaApaAnuGfzhoHjE1llrVwJpvU2sxt3b0Ir1T-O8B8ELR9h5XM_woaT4RziZYaZVRu18D1EBmX6gARSDlFcNFjkz_P1DeQ7Hl7tcWxg3Zzx0Z-IX6HsOrutg5V1KffZzb)
 
   
 Headache is a project by Vegyn, the elusive producer who became friends with James Blake in a nightclub and ended up working with Frank Ocean on _Blonde_ and _Endless_. Ever since, he has been releasing some great albums, but this second album under his Headache moniker really is something else. The warm-blooded productions are _vintage_ Vegyn, but what’s new is the spoken word poetry lyrics over it all.

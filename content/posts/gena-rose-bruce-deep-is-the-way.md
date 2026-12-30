@@ -7,7 +7,7 @@ description = "Gena Rose Bruce - Deep Is The Way: An album recommendation by Cam
 author = 'Camiel'
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB87_CIQNQleX2Mtb_ubpEnPxhAtukVz6a7w3zKMaAbpnN1N46dhOKSIMZP5X0gkNeBAdPw_MYfI4lU-Ynedoi7NyBOzGnDrNqivGxoKSuR-I9ROgV484sPa9Qy588BIEWfC7lt6pX8K1A807-MEgy871nVsdbAk2OO9s4nEBn3H6E9vNcbbVyb0bbiRZD/w320-h320/a0051501583_16.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB87_CIQNQleX2Mtb_ubpEnPxhAtukVz6a7w3zKMaAbpnN1N46dhOKSIMZP5X0gkNeBAdPw_MYfI4lU-Ynedoi7NyBOzGnDrNqivGxoKSuR-I9ROgV484sPa9Qy588BIEWfC7lt6pX8K1A807-MEgy871nVsdbAk2OO9s4nEBn3H6E9vNcbbVyb0bbiRZD/s700/a0051501583_16.jpg)
+[![](/images/covers/gena-rose-bruce-deep-is-the-way.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiB87_CIQNQleX2Mtb_ubpEnPxhAtukVz6a7w3zKMaAbpnN1N46dhOKSIMZP5X0gkNeBAdPw_MYfI4lU-Ynedoi7NyBOzGnDrNqivGxoKSuR-I9ROgV484sPa9Qy588BIEWfC7lt6pX8K1A807-MEgy871nVsdbAk2OO9s4nEBn3H6E9vNcbbVyb0bbiRZD/s700/a0051501583_16.jpg)
 
   
 

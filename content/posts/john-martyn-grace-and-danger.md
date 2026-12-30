@@ -7,7 +7,7 @@ description = "John Martyn - Grace and Danger: An album recommendation by Camiel
 author = 'Camiel'
 +++
 
-[![Grace And Danger': John Martyn At His Most Poignant And Cathartic](https://www.udiscovermusic.com/wp-content/uploads/2018/10/John-Martyn-Grace-and-Danger-album-cover-820.jpg)](https://open.spotify.com/album/05FPn66m4Ry59KRrKFCg3Q?si=ZYkvrox2QmO4klyRy_d35A)
+[![Grace And Danger': John Martyn At His Most Poignant And Cathartic](/images/covers/john-martyn-grace-and-danger.jpg)](https://open.spotify.com/album/05FPn66m4Ry59KRrKFCg3Q?si=ZYkvrox2QmO4klyRy_d35A)
 
 The European summer has been exceptionally sunny - so much so that large swaths of forested land have been devoured by hungry fires. While I usually opt for more cheerful and careless music when the sun is out, the current state of affairs leaves room for a more introspective record. Today, I’m bringing you John Martyn’s 1980 Grace & Danger, an album with a sound that fares well in barely lit rooms with a glass of whisky nearby.  
   

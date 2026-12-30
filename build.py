@@ -57,10 +57,6 @@ class Page:
         self.draft = bool(self.meta.get("draft", False))
         self.date = parse_date(self.meta.get("date"))
 
-        self.content = render_markdown(body)
-        self.image = first_image(self.content)
-        self.summary = summarize(self.content)
-
         # URL: content/posts/foo.md -> /posts/foo/ ; content/manifesto/_index.md -> /manifesto/
         rel = path.relative_to(CONTENT).with_suffix("")
         parts = list(rel.parts)
@@ -69,6 +65,42 @@ class Page:
         self.parts = parts
         self.section = parts[0] if len(parts) > 1 else ""
         self.url = "/" + "".join(p + "/" for p in parts)
+        self.is_post = self.section == "posts" and path.stem != "_index"
+
+        # "Artist – Album (1970)" -> artist, album, year (used for SEO metadata only)
+        self.artist, self.album, self.year = split_title(self.title) if self.is_post else ("", "", None)
+
+        self.content = render_markdown(body)
+        if self.is_post:
+            self.content = fill_alt_text(self.content, self.cover_alt)
+        self.image = first_image(self.content)
+        self.summary = summarize(self.content)
+        self.seo_description = self.make_seo_description()
+
+    @property
+    def seo_title(self):
+        """<title> for posts: "Artist – Album (1970) album recommendation"."""
+        if not (self.artist and self.album):
+            return f"{self.title} – album recommendation"
+        year = f" ({self.year})" if self.year else ""
+        return f"{self.artist} – {self.album}{year} album recommendation"
+
+    @property
+    def cover_alt(self):
+        if self.artist and self.album:
+            return f"Album cover of {self.album} by {self.artist}"
+        return f"Album cover: {self.title}"
+
+    def make_seo_description(self):
+        """Meta description. Posts whose description is still the boilerplate
+        template get one built from the post itself, so every page is unique."""
+        if not self.is_post:
+            return self.description
+        if self.description and "An album recommendation" not in self.description:
+            return self.description
+        by = f" by {self.author}" if self.author else ""
+        lead = f"{self.title}: album review and recommendation{by}. "
+        return lead + summarize(self.content, max(80, 230 - len(lead)))
 
     @property
     def author_url(self):
@@ -112,6 +144,47 @@ def render_markdown(body: str) -> str:
     for key, value in inserts.items():
         out = out.replace(f"<p>{key}</p>", value).replace(key, value)
     return out
+
+
+TITLE_SPLIT = re.compile(r"\s+[–—-]\s+")
+YEAR = re.compile(r"\s*\((\d{4})\)\s*$")
+
+
+def split_title(title: str):
+    parts = TITLE_SPLIT.split(title, maxsplit=1)
+    if len(parts) != 2:
+        return "", title, None
+    artist, album = parts
+    m = YEAR.search(album)
+    year = int(m.group(1)) if m else None
+    return artist.strip(), YEAR.sub("", album).strip(), year
+
+
+def fill_alt_text(content: str, alt: str) -> str:
+    """Give images without alt text a descriptive one. The first image is the cover."""
+    n = 0
+
+    def fix(m):
+        nonlocal n
+        n += 1
+        text = alt if n == 1 else alt.replace("Album cover of", "Image for")
+        return m.group(1) + 'alt="' + html.escape(text) + '"'
+
+    return re.sub(r'(<img\b[^>]*?)alt=""', fix, content)
+
+
+def absolute_urls(content: str, base_url: str) -> str:
+    """Make root-relative src/href absolute (for RSS readers and llms.txt)."""
+    return re.sub(r'((?:src|href)=")/(?!/)', r"\1" + base_url + "/", content)
+
+
+def compact(value):
+    """Drop None / empty values from (nested) dicts and lists, for JSON-LD."""
+    if isinstance(value, dict):
+        return {k: compact(v) for k, v in value.items() if v not in (None, "", [], {})}
+    if isinstance(value, list):
+        return [compact(v) for v in value if v not in (None, "", [], {})]
+    return value
 
 
 def first_image(content: str):
@@ -180,7 +253,9 @@ def build(include_drafts=False, dev=False):
     env.filters["date"] = lambda d, fmt="%B %-d, %Y": d.strftime(fmt) if d else ""
     env.filters["rfc822"] = lambda d: format_datetime(d) if d else ""
     env.filters["slug"] = slugify
-    env.filters["abs"] = lambda url: base_url + quote(url)
+    env.filters["abs"] = lambda url: url if not url or url.startswith(("http://", "https://")) else base_url + quote(url, safe="/#")
+    env.filters["compact"] = compact
+    env.filters["absolute_urls"] = lambda content: absolute_urls(content, base_url)
     env.globals.update(
         site=config,
         dev=dev,
@@ -217,7 +292,7 @@ def build(include_drafts=False, dev=False):
     authors = sorted(authors.items(), key=lambda a: (-len(a[1]), a[0]))
     write("/author/", "authors.html", authors=authors, title="Authors")
     for name, author_posts in authors:
-        write(f"/author/{slugify(name)}/", "author.html", name=name, posts=author_posts, title=name)
+        write(f"/author/{slugify(name)}/", "author.html", name=name, posts=author_posts, title=f"Album reviews by {name}")
 
     # redirects (QR stickers etc.)
     for src, target in config.get("redirects", {}).items():
@@ -229,11 +304,19 @@ def build(include_drafts=False, dev=False):
     # sitemap: (url, last modified). Listing pages change whenever the newest post does.
     newest = posts[0].date if posts else None
     sitemap = [("/", newest), ("/posts/", newest), ("/author/", newest)]
-    sitemap += [(p.url, p.date) for p in posts]
-    sitemap += [(p.url, None) for p in by_url.values()]
-    sitemap += [(f"/author/{slugify(n)}/", ps[0].date) for n, ps in authors]
+    sitemap = [(u, d, None) for u, d in sitemap]
+    sitemap += [(p.url, p.date, p.image) for p in posts]
+    sitemap += [(p.url, None, None) for p in by_url.values()]
+    sitemap += [(f"/author/{slugify(n)}/", ps[0].date, None) for n, ps in authors]
     write("/sitemap.xml", "sitemap.xml", urls=sitemap)
     write("/robots.txt", "robots.txt")
+    write("/llms.txt", "llms.txt", posts=posts, pages=list(by_url.values()), authors=authors)
+    if config.get("indexnow_key"):  # proves to Bing & co. that we own the site
+        (OUT / f"{config['indexnow_key']}.txt").write_text(config["indexnow_key"], encoding="utf-8")
+
+    external = [p.source.name for p in posts if p.image and p.image.startswith("http")]
+    if external:
+        print(f"  note: {len(external)} post(s) use an externally hosted cover; run: uv run tools/localize_images.py")
 
     print(f"built {len(posts)} posts, {len(by_url)} pages, {len(authors)} authors in {time.time() - t0:.2f}s")
 
@@ -292,7 +375,7 @@ def new_post(title, author):
 date = '{now}'
 draft = true
 title = "{title}"
-description = "{title}: An album recommendation{by} on why to listen to this album back-to-back."
+description = "{title}: An album recommendation{by} on why to listen to this album back-to-back."  # replace with one sentence about the album
 author = '{author}'
 +++
 

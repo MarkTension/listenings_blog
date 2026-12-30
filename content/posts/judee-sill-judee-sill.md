@@ -7,7 +7,7 @@ description = "Judee Sill - Judee Sill: An album recommendation by Camiel on why
 author = 'Camiel'
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3TcCDz5C7e6blV7I_CEOMB5tQ09iPOGL7RnMv8QqzvTDV7sB6CECPg34j7xlT7QLICq6_mMNis6yHnMycPtMH6WCFSBPfq8QoqNpYBCujfNtkSzjp5xrwDQrO63Ks0J3Ky9-NfXSwo5Z-EItlhmKqzmot928HhcxZEuGWuUEqyab3EWcgCu7k2hRKh-k/s1600/Judee_Sill_-_Judee_Sill_\(album\).png)](https://open.spotify.com/album/2zaIMRTlztlfkxLoo5nPtf?si=OTNsL0F3QE-UdbDMPbhHSQ)
+[![](/images/covers/judee-sill-judee-sill.png).png)](https://open.spotify.com/album/2zaIMRTlztlfkxLoo5nPtf?si=OTNsL0F3QE-UdbDMPbhHSQ)
 
   
 

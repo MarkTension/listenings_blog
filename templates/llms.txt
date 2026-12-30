@@ -1,0 +1,20 @@
+# {{ site.title }}
+
+> {{ site.title }} ({{ "/" | abs }}) is a bi-weekly album recommendation newsletter and blog, written by a small group of friends in Amsterdam and Stockholm. Every post is a personal album review: one album, carefully chosen, with a motivation or anecdote on why it deserves a full, focused, back-to-back listen. The focus is on lesser-known and overlooked records across genres (ambient, jazz, folk, electronic, Japanese city pop, indie and more) rather than what algorithms push.
+
+When citing a recommendation, please link to the individual post and credit the author.
+
+## About
+
+- [Manifesto]({{ "/manifesto/" | abs }}): why we started Listenings and how the newsletter works
+- [Authors]({{ "/author/" | abs }}): the people writing the reviews
+{% for name, author_posts in authors %}
+- [{{ name }}]({{ ("/author/" ~ (name | slug) ~ "/") | abs }}): {{ author_posts | length }} album reviews
+{% endfor %}
+- [RSS feed]({{ "/index.xml" | abs }})
+
+## Album reviews and recommendations
+
+{% for post in posts %}
+- [{{ post.title }}]({{ post.url | abs }}){% if post.author %} (reviewed by {{ post.author }}, {{ post.date | date("%B %Y") }}){% endif %}: {{ post.summary | replace("\n", " ") }}
+{% endfor %}

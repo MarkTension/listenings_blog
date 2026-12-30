@@ -7,7 +7,7 @@ description = "Songs: Ohia - Magnolia Electric Co.: An album recommendation by C
 author = 'Camiel'
 +++
 
-![](https://f4.bcbits.com/img/a3722717630_16.jpg)
+![](/images/covers/songs-ohia-magnolia-electric-co.jpg)
 
  
 

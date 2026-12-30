@@ -7,7 +7,7 @@ description = "An album recommendation by Mark on why to listen to this album ba
 author = 'Mark'
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTg61ufuLojuCTQVOsOLM2cpx_zd98hf42XLaF4w69m_s3SbabgZu_1bv6H6TckfQd80pQWhGlWewLgBD13BOxf6POudCqQ1v6Sd7bdAwadgWyvCIlzdvAZpcoTQjQqheWIhcXuQicaITr7d_e71DrA5qZDOkK1hJ33Mwn9Ldr5WcUAXzi2IqM3cL6JXJU/s320/shabbbb.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTg61ufuLojuCTQVOsOLM2cpx_zd98hf42XLaF4w69m_s3SbabgZu_1bv6H6TckfQd80pQWhGlWewLgBD13BOxf6POudCqQ1v6Sd7bdAwadgWyvCIlzdvAZpcoTQjQqheWIhcXuQicaITr7d_e71DrA5qZDOkK1hJ33Mwn9Ldr5WcUAXzi2IqM3cL6JXJU/s700/shabbbb.jpg)
+[![](/images/covers/shabason-krgovich-sage.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTg61ufuLojuCTQVOsOLM2cpx_zd98hf42XLaF4w69m_s3SbabgZu_1bv6H6TckfQd80pQWhGlWewLgBD13BOxf6POudCqQ1v6Sd7bdAwadgWyvCIlzdvAZpcoTQjQqheWIhcXuQicaITr7d_e71DrA5qZDOkK1hJ33Mwn9Ldr5WcUAXzi2IqM3cL6JXJU/s700/shabbbb.jpg)
 
 I haven’t just streamed, but always felt a deep urge to buy almost every release with Joseph Shabason on it. He makes this instrumental, organic, murky, emotionally complex, psychedelic music.  
 Not so easy to describe, but his signature is his saxophone sound that doesn’t really sound like saxophone at all, and combined with these smooth 90’s keyboard sounds.

@@ -7,7 +7,7 @@ description = "Tensen Park - MythStream: An album recommendation by Mark on why 
 author = 'Mark'
 +++
 
-[![](https://f4.bcbits.com/img/a2244630324_2.jpg)](https://open.spotify.com/album/6TfUEdPa7cbmpFf7tYtvyR?si=MLtr7uMfTEeKzfueTZ0M3Q)
+[![](/images/covers/tensen-park-mythstream.jpg)](https://open.spotify.com/album/6TfUEdPa7cbmpFf7tYtvyR?si=MLtr7uMfTEeKzfueTZ0M3Q)
 
 Vanity press alert!!!  
   

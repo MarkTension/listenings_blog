@@ -7,7 +7,7 @@ description = "Hiroshi Yoshimura - Quiet Forest: An album recommendation by Mark
 author = 'Mark'
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOdAisDrK0FetL0JheGl3z2aO1wAEsx6UmfY_kT1CLwAKvi2CtRsYCaIeGQnYv8FMBw4fgPsPBDjEgFDOfaYt_UDXjhh0cYjWc4rNQTymVAGcMG0P1y_kKnKZeXvPmr4bGv5HsCABjM4_Ea-2ZST7QVNxTzCd478TwKCXD5iPe1O_sNJSfX8qgIlDpxE_j/s320/quit_firest.jpeg)](https://hiroshi-yoshimura.bandcamp.com/album/quiet-forest)
+[![](/images/covers/hiroshi-yoshimura-quiet-forest.jpg)](https://hiroshi-yoshimura.bandcamp.com/album/quiet-forest)
 
   
 

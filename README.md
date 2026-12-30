@@ -23,6 +23,10 @@ Your text...
 
 Or let the script create it for you: `uv run build.py new "Artist - Album" --author Mark`
 
+- **Cover images:** paste any image URL; then run `uv run tools/localize_images.py` to copy it
+  into `static/images/covers/` so it can't break later. (The build reminds you if you forget.)
+- **Description:** replace the template sentence with one real sentence about the album if you can.
+  If you leave the template, the meta description is generated from the first lines of the post.
 - `draft = true` hides the post. So does a date in the future (until a build runs after that date).
 - The first image in the post is used as the thumbnail on the home page.
 - `{{< mailchimp >}}` inserts `partials/mailchimp.html`. Any file in `partials/` works this way.
@@ -48,6 +52,17 @@ The dependencies are declared at the top of `build.py`; uv installs them automat
 | A single post                 | `templates/post.html`         |
 | Manifesto and other pages     | `templates/page.html`         |
 | Images, favicon, CNAME        | `static/` (copied as-is)      |
+| SEO: titles, structured data  | `templates/base.html`         |
+| Overview for LLMs             | `templates/llms.txt`          |
 
 Templates are plain HTML with [Jinja](https://jinja.palletsprojects.com/templates/) tags:
 `{{ page.title }}`, `{% for post in posts %}...{% endfor %}`, `{% if ... %}`.
+
+## SEO & search engines
+
+- Every post gets an "Artist – Album album recommendation" title, a unique meta description,
+  alt text on the cover, and JSON-LD (Organization + WebSite + BlogPosting about a MusicAlbum).
+- `/llms.txt` lists every review with a one-line summary, for LLMs and AI search.
+- After each deploy, `tools/indexnow.py` pings IndexNow (Bing, which feeds ChatGPT search, and others)
+  with the pages that changed. The key is `indexnow_key` in `site.toml`.
+- Add our social profiles to `same_as` in `site.toml`.

@@ -6,7 +6,7 @@ description = "An album recommendation on why to listen to this album back-to-ba
 
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIceL7YNvAtMKyNKKeIBbnXReFxSMaDd3CD9s7iozXQzhhnRSWaP95oujBzJeb03M-vrpnfPSnPw1u39MCi3YvlTBS7zI8A_sbYdNv_vkYsZAxq_i-InBg4j4Ig82OXAYPgydSsHBzRJuEovbBpR68_rDS_H4a1pz2x7YxLTISj0vwBmaDx-nNdo53SENz/s320/cactus_GS.png)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIceL7YNvAtMKyNKKeIBbnXReFxSMaDd3CD9s7iozXQzhhnRSWaP95oujBzJeb03M-vrpnfPSnPw1u39MCi3YvlTBS7zI8A_sbYdNv_vkYsZAxq_i-InBg4j4Ig82OXAYPgydSsHBzRJuEovbBpR68_rDS_H4a1pz2x7YxLTISj0vwBmaDx-nNdo53SENz/s1478/cactus_GS.png)
+[![](/images/covers/hello.jpg)](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIceL7YNvAtMKyNKKeIBbnXReFxSMaDd3CD9s7iozXQzhhnRSWaP95oujBzJeb03M-vrpnfPSnPw1u39MCi3YvlTBS7zI8A_sbYdNv_vkYsZAxq_i-InBg4j4Ig82OXAYPgydSsHBzRJuEovbBpR68_rDS_H4a1pz2x7YxLTISj0vwBmaDx-nNdo53SENz/s1478/cactus_GS.png)
 
   
   

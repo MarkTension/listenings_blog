@@ -7,7 +7,7 @@ description = "Discovery Zone - Remote Control: An album recommendation by Stef 
 author = 'Stef'
 +++
 
-[![](https://blogger.googleusercontent.com/img/a/AVvXsEi_t_v8UX9Tyj_VHBOXXvHiLoRn4Nd1wrxkK_ctznA4ZBRZT9-kMWQ4xC9YzJAbmwFMhjg9NdrhDZ1k9l94V5M94k7vg9zm9UX_0jyCUQ7ygWETF2ve-uv95tP2isEK7e1q7O4P-i42CfuiLB8kO09E15nRoRr-ice8-qfGLJK-DryCX4l5eqQmrNbPl5o)](https://open.spotify.com/album/3ikMmpjQ8lDqeDPwChZTSM?si=cIN30BjzT5iFSKqEDHLq2Q)
+[![](/images/covers/discovery-zone-remote-control.jpg)](https://open.spotify.com/album/3ikMmpjQ8lDqeDPwChZTSM?si=cIN30BjzT5iFSKqEDHLq2Q)
 
   
 

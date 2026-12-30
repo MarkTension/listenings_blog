@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  {% for u, lastmod in urls %}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  {% for u, lastmod, image in urls %}
   <url>
     <loc>{{ u | abs }}</loc>
     {% if lastmod %}<lastmod>{{ lastmod.isoformat() }}</lastmod>{% endif %}
+    {% if image %}<image:image><image:loc>{{ image | abs }}</image:loc></image:image>{% endif %}
   </url>
   {% endfor %}
 </urlset>

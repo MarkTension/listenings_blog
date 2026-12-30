@@ -2,7 +2,7 @@
 {% block main %}
 <article class="post">
   <header>
-    <a href="/" class="section-label">{{ site.title }}</a>
+    <a href="/" class="section-label">{{ site.title }} · Album review</a>
     <h1>{{ page.title }}</h1>
     {% if page.author %}<p class="byline"><a href="{{ page.author_url }}">{{ page.author }}</a></p>{% endif %}
     {% if page.date %}<time datetime="{{ page.date.isoformat() }}">{{ page.date | date }}</time>{% endif %}

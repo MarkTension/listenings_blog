@@ -7,7 +7,7 @@ description = "YS - Burn: An album recommendation by Mark on why to listen to th
 author = 'Mark'
 +++
 
-![](https://f4.bcbits.com/img/a2194365819_16.jpg)
+![](/images/covers/ys-burn.jpg)
 
   
 It’s super cool how this album just came out, but what a time-machine it really is. On the first listen I got transported into my favorite trip-hop-soundtracked 90’s high octane movies.  

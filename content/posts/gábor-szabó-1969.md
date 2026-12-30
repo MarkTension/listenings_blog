@@ -7,7 +7,7 @@ description = "Gábor Szabó - 1969: An album recommendation by Stef on why to l
 author = 'Stef'
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghLYuVK3I2xalRJpWWG_kh1H1HcfF-HcXzAZQZzCk25NXHlmx6eTTShp05Qb9_fRK2ADJzhFRsYE2ZnXS0owCas9EyFYwzu6V8SRl-37j_xOLamipS758fiCr_djY6EZDP2D-T94SsZWOf81sbKYACfEyWrGns8lbVmVOW1XyrBQBpqWmcNBm5NXYKbqI/s1600/1969_\(Ga%CC%81bor_Szabo%CC%81_album\).jpg)](https://open.spotify.com/album/1q2ErTOAW7U3cx1LqucD1a?si=lapCB9c8TlWDn2HSCjwUXg)
+[![](/images/covers/gabor-szabo-1969.jpg).jpg)](https://open.spotify.com/album/1q2ErTOAW7U3cx1LqucD1a?si=lapCB9c8TlWDn2HSCjwUXg)
 
   
 Last week, Spotify bought WhoSampled. For those who do not know, it’s a massive community-driven database of information on reused music. Spotify says it will add WhoSampled’s data to the platform through a forthcoming “SongDNA” feature. The internet’s busiest music nerd, [Anthony Fantano](https://www.instagram.com/reel/DRViF03F4pd/), is concerned about the purchase, most importantly because it might give major labels more power to earn money through credits.

@@ -7,7 +7,7 @@ description = "Ryan Davis & the Roadhouse Band - New Threats From The Soul: An a
 author = 'Camiel'
 +++
 
-![RYAN DAVIS & the Roadhouse Band "New Threats from the Soul" | Ryan Davis &  the Roadhouse Band | Sophomore Lounge](https://f4.bcbits.com/img/a1433588771_10.jpg)
+![RYAN DAVIS & the Roadhouse Band "New Threats from the Soul" | Ryan Davis &  the Roadhouse Band | Sophomore Lounge](/images/covers/ryan-davis-the-roadhouse-band-new-threats-from-the-soul.jpg)
 
   
 

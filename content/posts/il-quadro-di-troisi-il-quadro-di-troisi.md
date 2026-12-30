@@ -6,7 +6,7 @@ description = "Il Quadro di Troisi - Il Quadro di Troisi: An album recommendatio
 
 +++
 
-[![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgENDm3SCu1DZAXj5zbl-U7YdoHnkoRzyxqz344hk3iaIPgYpW-NsYla38A0lY0mG7ApmF9tHWqib6JPXWTTuUGEvBf6JdXx6EtIDj1O1bQb0W88l0kqOrnC0MgeCwND-wrgL5hIH8s3kbBrOisHn_YSF1O6M03oCTVDTtLkPy2FKum95_pjp6AU4cnsXk/s1600/ab67616100005174cc88cd4faa16624420fe2b5d.jpg)](https://open.spotify.com/album/4jSXeII5Vv1ODLIbk2ksCZ?si=bXcgwSdLTI-t3domFRHUPg)
+[![](/images/covers/il-quadro-di-troisi-il-quadro-di-troisi.jpg)](https://open.spotify.com/album/4jSXeII5Vv1ODLIbk2ksCZ?si=bXcgwSdLTI-t3domFRHUPg)
 
   
 

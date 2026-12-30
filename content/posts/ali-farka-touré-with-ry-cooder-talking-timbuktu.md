@@ -7,7 +7,7 @@ description = "Ali Farka Touré With Ry Cooder - Talking Timbuktu: An album reco
 author = 'Berry'
 +++
 
-[![](https://blogger.googleusercontent.com/img/a/AVvXsEjBPs_XjdZsaZ1dWOb62SWtObiHM_q7jbtQdmuyiGS7OfjiUkKQYO84Z3GssIUtK50-8qgFmWxXXDtT4z_EdEZuHw8I-tmdhIuu3uuyP-eqk5URsdAF5r6m0KxfhDcGitVGKEl4jdZ6RBEK5Omlw3Ja9eFMQj7MUGB0E9ej9HblS3wCEnT3rP7MkZ3903Fo=w320-h319)](https://song.link/nl/i/1528519981)
+[![](/images/covers/ali-farka-toure-with-ry-cooder-talking-timbuktu.jpg)](https://song.link/nl/i/1528519981)
 
 I think it must be the heat that's making me reach for this record again and again recently. Listen to  'Amandrai', the sluggish, stubbornly-chugging-along track at the album's midpoint and tell me it doesn't sound like it was made to be played strictly at temperatures of 35°C and up.  
   

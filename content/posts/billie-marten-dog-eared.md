@@ -7,7 +7,7 @@ description = "Billie Marten - Dog Eared: An album recommendation by Camiel on w
 author = 'Camiel'
 +++
 
-![Op 'Dog eared' baant Billie Marten zich langzaam een weg naar het hart -  Indiestyle](https://www.indiestyle.be/wp-content/uploads/2025/07/billie-marten-cover.jpg)
+![Op 'Dog eared' baant Billie Marten zich langzaam een weg naar het hart -  Indiestyle](/images/covers/billie-marten-dog-eared.jpg)
 
   
 

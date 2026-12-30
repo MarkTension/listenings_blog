@@ -7,7 +7,7 @@ description = "Single Gun Theory - Millions, Like Stars in My Hands: An album re
 author = 'Camiel'
 +++
 
-![](https://f4.bcbits.com/img/a2037181200_16.jpg)
+![](/images/covers/single-gun-theory-millions-like-stars-in-my-hands.jpg)
 
   
 
